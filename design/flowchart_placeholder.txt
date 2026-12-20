@@ -1,0 +1,7 @@
+FLOWCHART FOR PRODUCE BUYING SYSTEM
+
+Group: E-G02
+
+A proper flowchart PDF will be added here
+after the group completes and verifies the
+program design.
