@@ -1,0 +1,40 @@
+ICT1202 COURSEWORK ONE: DESIGN DECISIONS
+Group: E-G02
+Project: Produce Buying System
+
+DECISION 1: PROGRAMMING LANGUAGE
+Choice: Use the C programming language.
+Alternative: Python.
+Reason: C is the programming language required
+for this coursework.
+
+DECISION 2: INPUT VALIDATION
+Choice: Validate all user inputs before calculations.
+Alternative: Calculate immediately after receiving inputs.
+Reason: Validation prevents impossible values
+from producing incorrect results.
+
+DECISION 3: NAMED CONSTANTS
+Choice: Use named constants for prices,
+wet-weight allowance and deduction rate.
+Alternative: Write the numbers directly in formulas.
+Reason: Named constants improve readability
+and make future changes easier.
+
+DECISION 4: CONDITIONAL STATEMENTS
+Choice: Use if, else if and else statements
+to determine the produce grade price.
+Alternative: Use separate calculations for each grade.
+Reason: Conditional statements make the program
+easier to understand and maintain.
+
+DECISION 5: RECEIPT OUTPUT
+Choice: Display a receipt showing gross value,
+wet-weight deduction and final amount payable.
+Alternative: Display only the final amount.
+Reason: A detailed receipt makes the calculation
+transparent to the produce seller.
+
+NOTE:
+These are proposed decisions. The group should
+review and agree on them before final submission.
