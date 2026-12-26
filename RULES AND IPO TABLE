@@ -20,3 +20,28 @@ VALIDATION RULES:
 
 CALCULATION RULE:
 Total = quantity x price per kg for that band/category
+
+
+IPO TABLE - TEA LEAVES BUYING - VERSION F
+Group EG02 - Produce Buying
+Business Name: Shamba Tea
+Analysts: Ssemuko Arafah and Kembabazi Joan
+
++-------------------+---------------------------+-------------------+
+| INPUT             | PROCESS                   | OUTPUT            |
++-------------------+---------------------------+-------------------+
+| Farmer            | Reject if kg <= 0         | Shamba Tea       |
+| Ssemwogerere      |                           |         |
+| Martin            | Reject if code is not     |                   |
+|                   | 1, 2 or 3                 | Farmer:           |
+| Tea grade code    |                           | Ssemwegerere      |
+| 1 = Grade A       | Use code to get           | Martin            |
+| 2 = Grade B       | grade                     |                   |
+| 3 = Grade C       |                           | Tea leaves grade  |
+|                   | Check kg band for price:  | Quantity in kg    |
+| Quantity of tea   | Up to 50kg = 1000 UGX     | Price per kg UGX  |
+| leaves in kg      | Up to 200kg = 1200 UGX    | Amount UGX        |
+|                   | Over 200kg = 1500 UGX     |                   |
+|                   | Amount = kg x price       | TOTAL TO PAY      |
+|                   |                           | FARMER UGX        |
++-------------------+---------------------------+-------------------+
