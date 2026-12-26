@@ -3,9 +3,9 @@ Problem Analysts: SSEMUKO ARAFAH and KEMBABAZU JOAN
 Case: Produce Buying, Version: F
 
 CATEGORY RULES :
-Code 1 = [grade A tea leaves]
-Code 2 = [grade B tea leaves]
-Code 3 = [grade C tea leaves]
+Code 1 = grade A tea leaves
+Code 2 = grade B tea leaves
+Code 3 = grade C tea leaves
 Unknown code = reject, show error, stop
 
 BAND RULES (quantity in kg):
