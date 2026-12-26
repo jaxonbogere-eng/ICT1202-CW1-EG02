@@ -1,0 +1,22 @@
+RULES FOR PRODUCE BUYING - Group EG02
+Problem Analysts: SSEMUKO ARAFAH and KEMBABAZU JOAN
+Case: Produce Buying, Version: F
+
+CATEGORY RULES :
+Code 1 = [grade A tea leaves]
+Code 2 = [grade B tea leaves]
+Code 3 = [grade C tea leaves]
+Unknown code = reject, show error, stop
+
+BAND RULES (quantity in kg):
+1 to 50 kg = 1000 UGX per kg
+51 to 200 kg = 1200 UGX per kg
+Over 200 kg = 1500 UGX per kg
+
+VALIDATION RULES:
+1. Quantity must be more than 0
+2. Code must be 1, 2 or 3 only
+3. Negative input = reject with message, no calculation
+
+CALCULATION RULE:
+Total = quantity x price per kg for that band/category
