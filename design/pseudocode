@@ -1,1 +1,49 @@
-.gitkeep
+ PSEUDOCODE: TEA LEAVES BUYING SYSTEM
+
+START
+
+    DECLARE TeaGradeCode, Quantity AS INTEGER
+    DECLARE Grade AS STRING
+    DECLARE PricePerKg, TotalAmount AS INTEGER
+
+    CONSTANT BAND_1_RATE = 1000
+    CONSTANT BAND_2_RATE = 1200
+    CONSTANT BAND_3_RATE = 1500
+
+    OUTPUT "Enter tea grade code (1, 2 or 3):"
+    INPUT TeaGradeCode
+
+    IF TeaGradeCode < 1 OR TeaGradeCode > 3 THEN
+        OUTPUT "ERROR: Invalid tea grade code."
+        STOP
+    END IF
+
+    OUTPUT "Enter quantity of tea leaves in kg:"
+    INPUT Quantity
+
+    IF Quantity <= 0 THEN
+        OUTPUT "ERROR: Quantity must be greater than zero."
+        STOP
+    END IF
+
+    IF TeaGradeCode = 1 THEN
+        SET Grade = "Grade A"
+    ELSE IF TeaGradeCode = 2 THEN
+        SET Grade = "Grade B"
+    ELSE
+        SET Grade = "Grade C"
+    END IF
+
+    IF Quantity <= 50 THEN
+        SET PricePerKg = BAND_1_RATE
+    ELSE IF Quantity <= 200 THEN
+        SET PricePerKg = BAND_2_RATE
+    ELSE
+        SET PricePerKg = BAND_3_RATE
+    END IF
+
+    SET TotalAmount = Quantity * PricePerKg
+
+    OUTPUT Grade, Quantity, PricePerKg, TotalAmount
+
+END
