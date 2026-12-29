@@ -1,0 +1,47 @@
+RULES FOR PRODUCE BUYING - Group E-G02
+Problem Analysts: SSEMUKO ARAFAH and KEMBABAZI JOAN
+Case: Produce Buying, Version: F
+
+CATEGORY RULES :
+Code 1 = grade A tea leaves
+Code 2 = grade B tea leaves
+Code 3 = grade C tea leaves
+Unknown code = reject, show error, stop
+
+BAND RULES (quantity in kg):
+1 to 50 kg = 1000 UGX per kg
+51 to 200 kg = 1200 UGX per kg
+Over 200 kg = 1500 UGX per kg
+
+VALIDATION RULES:
+1. Quantity must be more than 0
+2. Code must be 1, 2 or 3 only
+3. Negative input = reject with message, no calculation
+
+CALCULATION RULE:
+Total = quantity x price per kg for that band/category
+
+
+IPO TABLE - TEA LEAVES BUYING - VERSION F
+Group EG02 - Produce Buying
+Business Name: Shamba Tea
+Analysts: Ssemuko Arafah and Kembabazi Joan
+
++-------------------+---------------------------+-------------------+
+| INPUT             | PROCESS                   | OUTPUT            |
++-------------------+---------------------------+-------------------+
+| Farmer            | Reject if kg <= 0         | Shamba Tea       |
+| Ssemwogerere      |                           |         |
+| Martin            | Reject if code is not     |                   |
+|                   | 1, 2 or 3                 | Farmer:           |
+| Tea grade code    |                           | Ssemwegerere      |
+| 1 = Grade A       | Use code to get           | Martin            |
+| 2 = Grade B       | grade                     |                   |
+| 3 = Grade C       |                           | Tea leaves grade  |
+|                   | Check kg band for price:  | Quantity in kg    |
+| Quantity of tea   | Up to 50kg = 1000 UGX     | Price per kg UGX  |
+| leaves in kg      | Up to 200kg = 1200 UGX    | Amount UGX        |
+|                   | Over 200kg = 1500 UGX     |                   |
+|                   | Amount = kg x price       | TOTAL TO PAY      |
+|                   |                           | FARMER UGX        |
++-------------------+---------------------------+-------------------+
