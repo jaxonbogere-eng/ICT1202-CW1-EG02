@@ -1,4 +1,4 @@
-C programmers KIYIWA PATRICK WASSWA, SSEMANDA ELVIS & NAMUGAMBE 
+C programmers KAYIWA PATRICK WASSWA, SSEMANDA ELVIS & NAMUGAMBE 
 NEVIS MACKLINE 
 #include<stdio.h>
 #include<string.h>
