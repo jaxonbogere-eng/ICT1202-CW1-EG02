@@ -1,10 +1,10 @@
 ICT1202 Coursework One – Decision Problems
 
 Group: E-G02
-Cohort: Evening
+Cohort: Evening students 
 University: Victoria University Kampala
 
-Project Description
+project description -ict project 
 
 This repository contains the group's work for ICT1202 Coursework One – Decision Problems.
 
@@ -18,6 +18,6 @@ tests/ – Test cases and testing documentation.
 
 contribution/ – Group members' contributions.
 
-Version Control
+Version control
 
-Git and GitHub are used to manage the group's work and track contributions.
+Got and GitHub are used to manage the group's work and track contributions.
