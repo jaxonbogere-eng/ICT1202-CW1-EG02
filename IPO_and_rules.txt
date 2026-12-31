@@ -1,5 +1,28 @@
+PROBLEM ANALYSIS , RULES AND IPO TABLE FOR PRODUCE BUYING-  EG02.
+CASE : PRODUCE BUYING , CASE NUMBER 30 , VERSION F
+ANALYSTS : SSEMUKO ARAFAH VU - BAE-2607-3213-EVE AND KEMBABAZI JOAN VU-BAE-2607-0144-EVE.
+
+PROBLEM ANALYSIS.
+A tea buying center needs an automated system to evaluate farmer tea leaf deliveries , verify valid produce grades and weights , determine the applicable unit price per kilogram based on delivery weight tiers and compute the accurate payout in Ugandan shillings(UGX).
+
+OBJECTIVES.
+Validate that the entered tea category code is 1, 2 or 3 and reject  any unknown code immediately.
+Validate that the delivered weight (quantity in kg) is strictly greater than zero.
+Classify valid deliveries into Grade A, Grade B  or Grade C tea leaves.
+Apply the correct tiered rate per kg(1,000 UGX for 50 kg , 1,200 UGX for above 50 kg up to 200 kg , 1,500 UGX for above 200kg).
+Calculate and display the total payment in UGX or display an error message and stop if inputs are invalid.
+
+SCOPE AND EDGE CASES .
+Handles single delivery transactions per run.
+Boundary weights ( exactly 50kg and 200kg) and decimal weights( for example 50.5 kg ) must fall into the defined tier without gaps.
+Invalid codes ( for example 0, 4, 5 , 6 , negative numbers ) or non-positive weights (<=0 kg ) must trigger an error and terminate processing before calculation.
+
+
+
+
+
 RULES FOR PRODUCE BUYING - Group E-G02
-Problem Analysts: SSEMUKO ARAFAH VU-BAE-2607-3213-EVE  and KEMBABAZI JOAN VU-BAE-2607-0144-EVE
+ANALYSTS: SSEMUKO ARAFAH VU-BAE-2607-3213-EVE  and KEMBABAZI JOAN VU-BAE-2607-0144-EVE
 Case: Produce Buying, Version: F
 
 CATEGORY RULES :
