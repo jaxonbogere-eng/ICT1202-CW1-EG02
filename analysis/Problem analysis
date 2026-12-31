@@ -1,1 +1,18 @@
 
+ Problem Analysis
+ by SSEMUKO ARAFAH and KEMBABAZI JOAN 
+ version F
+ case produce buying 
+
+The current system is manual. Work is done using books and papers,
+
+Problems in current system,
+. slow: Searching records takes long time
+. Errors: Writing by hand causes mistakes
+. Loss of data: Papers can get lost or damaged
+. No security: Anyone can see or change records
+. Hard to update: Changing information is difficult
+. No backup: If book is lost, all data is lost
+
+Therefore, a computer system is needed to make work fast, accurate, secure, and easy to store.
+
