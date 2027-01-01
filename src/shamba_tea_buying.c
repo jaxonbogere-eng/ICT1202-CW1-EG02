@@ -1,28 +1,19 @@
+
 #include <stdio.h>
-#include <string.h>
 
 int main(void)
 {
-    char farmerName[100];
-    char grade[20];
-
     int code;
-    double quantity;
-    double pricePerKg;
-    double total;
+    double totalWeight, wetWeight;
+    double pricePerKg, valueAtGradePrice;
+    double excessWetLeaf, wetLeafDeduction;
+    double amountPaid;
 
-    const double BAND_1_RATE = 1000;
-    const double BAND_2_RATE = 1200;
-    const double BAND_3_RATE = 1500;
-
-    printf("Enter farmer's name: ");
-    if (fgets(farmerName, sizeof(farmerName), stdin) == NULL)
-    {
-        printf("ERROR: Invalid farmer name.\n");
-        return 1;
-    }
-
-    farmerName[strcspn(farmerName, "\n")] = '\0';
+    const double GRADE_1_RATE = 600;
+    const double GRADE_2_RATE = 450;
+    const double GRADE_3_RATE = 300;
+    const double WET_LEAF_ALLOWANCE = 10;
+    const double WET_LEAF_DEDUCTION_RATE = 200;
 
     printf("Enter tea grade code (1, 2 or 3): ");
 
@@ -32,59 +23,91 @@ int main(void)
         return 1;
     }
 
+    if (code < 1 || code > 3)
+    {
+        printf("ERROR: Tea grade code must be 1, 2 or 3.\n");
+        return 1;
+    }
+
+    printf("Enter total weight of leaf (1 to 5000 kg): ");
+
+    if (scanf("%lf", &totalWeight) != 1)
+    {
+        printf("ERROR: Invalid total weight input.\n");
+        return 1;
+    }
+
+    if (totalWeight < 1 || totalWeight > 5000)
+    {
+        printf("ERROR: Total weight must be between 1 and 5000 kg.\n");
+        return 1;
+    }
+
+    printf("Enter weight of wet leaf (0 to 5000 kg): ");
+
+    if (scanf("%lf", &wetWeight) != 1)
+    {
+        printf("ERROR: Invalid wet-leaf weight input.\n");
+        return 1;
+    }
+
+    if (wetWeight < 0 || wetWeight > 5000)
+    {
+        printf("ERROR: Wet-leaf weight must be between 0 and 5000 kg.\n");
+        return 1;
+    }
+
+    if (wetWeight > totalWeight)
+    {
+        printf("ERROR: Wet-leaf weight cannot exceed total leaf weight.\n");
+        return 1;
+    }
+
     if (code == 1)
     {
-        strcpy(grade, "Grade A");
+        pricePerKg = GRADE_1_RATE;
     }
     else if (code == 2)
     {
-        strcpy(grade, "Grade B");
-    }
-    else if (code == 3)
-    {
-        strcpy(grade, "Grade C");
+        pricePerKg = GRADE_2_RATE;
     }
     else
     {
-        printf("ERROR: Invalid tea grade code.\n");
-        printf("Only codes 1, 2 and 3 are accepted.\n");
-        return 1;
+        pricePerKg = GRADE_3_RATE;
     }
 
-    printf("Enter quantity of tea leaves in kg: ");
+    valueAtGradePrice = totalWeight * pricePerKg;
 
-    if (scanf("%lf", &quantity) != 1)
+    if (wetWeight > WET_LEAF_ALLOWANCE)
     {
-        printf("ERROR: Invalid quantity input.\n");
-        return 1;
-    }
-
-    if (quantity <= 0)
-    {
-        printf("ERROR: Quantity must be greater than zero.\n");
-        return 1;
-    }
-
-    if (quantity <= 50)
-    {
-        pricePerKg = BAND_1_RATE;
-    }
-    else if (quantity <= 200)
-    {
-        pricePerKg = BAND_2_RATE;
+        excessWetLeaf = wetWeight - WET_LEAF_ALLOWANCE;
     }
     else
     {
-        pricePerKg = BAND_3_RATE;
+        excessWetLeaf = 0;
     }
 
-    total = quantity * pricePerKg;
+    wetLeafDeduction = excessWetLeaf * WET_LEAF_DEDUCTION_RATE;
 
-    printf("\nFarmer Name: %s\n", farmerName);
-    printf("Tea Grade: %s\n", grade);
-    printf("Quantity: %.2f kg\n", quantity);
-    printf("Price per kg: UGX %.2f\n", pricePerKg);
-    printf("TOTAL TO PAY: UGX %.2f\n", total);
+    amountPaid = valueAtGradePrice - wetLeafDeduction;
+
+    printf("\n====================================\n");
+    printf("       TEA LEAVES PURCHASE DETAILS\n");
+    printf("====================================\n");
+
+    printf("Tea Grade Code       : %d\n", code);
+    printf("Total Leaf Weight    : %.2f kg\n", totalWeight);
+    printf("Wet Leaf Weight      : %.2f kg\n", wetWeight);
+
+    printf("------------------------------------\n");
+    printf("Price per kg         : UGX %.2f\n", pricePerKg);
+    printf("Value at Grade Price : UGX %.2f\n", valueAtGradePrice);
+    printf("Excess Wet Leaf      : %.2f kg\n", excessWetLeaf);
+    printf("Wet Leaf Deduction   : UGX %.2f\n", wetLeafDeduction);
+
+    printf("------------------------------------\n");
+    printf("TOTAL AMOUNT PAYABLE : UGX %.2f\n", amountPaid);
+    printf("====================================\n");
 
     return 0;
 }
