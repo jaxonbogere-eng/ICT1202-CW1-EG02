@@ -1,1 +1,30 @@
+NAME: Nabakiibi Deborah
 
+REGISTRATION NUMBER: VU-BIT-2611-1038-EVE
+
+COURSE: ICT 1202 – Programming Fundamentals
+
+GROUP: E-G02
+
+CASE: 30 – Produce Buying, Version F
+
+ROLE: Pseudocode 
+
+MY CONTRIBUTIONS:
+
+1. Prepared the pseudocode for the Shamba Tea Buying System based on Case 30, Version F requirements.
+
+2. Defined the required inputs: tea grade code, total tea-leaf weight and wet-leaf weight.
+
+3. Included validation rules for grade codes from 1 to 3, total weight from 1 to 5,000 kg and wet weight from 0 to 5,000 kg.
+
+4. Described the grade-based pricing logic: Grade 1 at UGX 600/kg, Grade 2 at UGX 450/kg and Grade 3 at UGX 300/kg.
+
+5. Specified the wet-leaf allowance of 10 kg and the deduction of UGX 200 for each kilogram above the allowance.
+
+6. Developed the calculation and output sequence for determining the amount payable.
+
+7. Structured the pseudocode with clear constants, conditions and processes to ensure it could be translated consistently into C code and tested against the official test data.
+
+GITHUB REPOSITORY:
+https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02
