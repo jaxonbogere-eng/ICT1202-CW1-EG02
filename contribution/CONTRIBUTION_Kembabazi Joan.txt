@@ -8,7 +8,7 @@ GROUP: E-G02
 
 CASE: 30 – Produce Buying, Version F
 
-ROLE:  Problem analysis and IPO table
+ROLE:  Problem analysis , Rules and IPO table
 
 MY CONTRIBUTIONS:
 
