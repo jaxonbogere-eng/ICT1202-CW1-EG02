@@ -1,20 +1,21 @@
-MY CONTRIBUTIONS
-
 NAME: Bogere Jackson
+
 REGISTRATION NUMBER: VU-BCS-2607-2326-EVE
+
 COURSE: ICT 1202 – Programming Fundamentals
+
 GROUP: E-G02
+
 CASE: 30 – Produce Buying, Version F
 
-ROLES AND RESPONSIBILITIES
-Coordinating and supervising group activities.
-Assigning and monitoring responsibilities.
-Managing the GitHub repository.
-Organising files and managing version control.
-Developing the C program.
-Debugging and testing the program.
+CONTRIBUTIONS
+1. Coordinating and supervising group activities.
+2. Assigning and monitoring responsibilities.
+3. Managing the GitHub repository.
+4. Organising files and managing version control.
+5. Developing the C program.
 
 GITHUB REPOSITORY:
-https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02
+https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02.git
 
 DATE: 1st January 2027
