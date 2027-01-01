@@ -1,1 +1,26 @@
+NAME: KEMBABAZI JOAN 
 
+REGISTRATION NUMBER: VU-BAE-2607-0144-EVE
+
+COURSE: ICT 1202 – Programming Fundamentals
+
+GROUP: E-G02
+
+CASE: 30 – Produce Buying, Version F
+
+ROLE: Problem analysis , Rules and IPO table
+
+MY CONTRIBUTIONS:
+WHAT I PRODUCED
+I discussed the problem analysis with Ssemuko Arafah.
+I produced and uploaded the Rules and IPO table.
+In the  rules , I defined the band rules :
+Up to 50 kg = 1,000 UGX per kg.
+Above 50 kg up to 200 kg = 1,200 UGX per kg.
+Above 200 kg = 1,500 UGX per kg.
+I also identified the edge cases: exactly 50 kg , exactly 200 kg and decimal weights like 50.5 kg.
+
+In the IPO table , Identified the process for checking the kg band and calculating amount = kg x price and the outputs : farmer name , tea grade , quantity in kg , price per kg amount and total to pay.
+
+MY MAIN COMMITS ID
+Commit ID : d6886aa added personal test row 
