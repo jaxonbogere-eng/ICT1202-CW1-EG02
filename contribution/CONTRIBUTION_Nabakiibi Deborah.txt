@@ -25,6 +25,9 @@ MY CONTRIBUTIONS:
 6. Developed the calculation and output sequence for determining the amount payable.
 
 7. Structured the pseudocode with clear constants, conditions and processes to ensure it could be translated consistently into C code and tested against the official test data.
+my main commits
+30890d2 psedeucode
+d7130e6 personal test row
 
 GITHUB REPOSITORY:
 https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02
