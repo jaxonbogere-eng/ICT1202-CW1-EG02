@@ -14,7 +14,8 @@ CONTRIBUTIONS
 3. Managing the GitHub repository.
 4. Organising files and managing version control.
 5. Developing the C program.
-
+My main commits;
+row6testing_4176610_Bogere jackson
 GITHUB REPOSITORY:
 https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02.git
 
