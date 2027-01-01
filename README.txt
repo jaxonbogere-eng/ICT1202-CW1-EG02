@@ -6,6 +6,8 @@ Group: E-G02
 Cohort: Evening
 Case: 30 – Produce Buying, Version F
 
+https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02.git
+
     Introduction
 
 This repository contains the work completed by Group E-G02 for Coursework One in ICT 1202 – Programming Fundamentals at Victoria University Kampala.
