@@ -1,1 +1,25 @@
+NAME: Ssemanda Elvis
 
+REGISTRATION NUMBER: VU-BCS-2607-0313-EVE
+
+COURSE: ICT 1202 – Programming Fundamentals
+
+GROUP: E-G02
+
+CASE: 30 – Produce Buying, Version F
+
+ROLE: C Programmer
+
+MY CONTRIBUTIONS:
+
+1. Developed the Shamba Tea buying programing system
+2. Added inputs for the tea grade, total leaf weight and wet-leaf weight.
+3. Added checks to prevent invalid grades and weights.
+4. Implemented grade-based pricing for Grade 1, Grade 2 and Grade 3 tea leaves.
+5. Added the 10 kg wet-leaf allowance and the UGX 200 deduction for each extra kilogram.
+6. Calculated the total tea value, deductions and final payment.
+7. Designed the program output to display purchase details and the final amount clearly.
+8. Used constants for tea prices, allowances and deductions to make the code easier to manage.
+
+GITHUB REPOSITORY:
+https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02
