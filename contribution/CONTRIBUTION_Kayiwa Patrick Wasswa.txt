@@ -12,3 +12,9 @@ CONTRIBUTIONS
 1. My role was to build the C code > PROGRAMMER
 2. Developed the Shamba Tea Buying Management System in C 
 3. Program testing screenshots to GitHub.
+
+GITHUB LINK:
+https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02
+
+DATE:
+1st.01.2027
