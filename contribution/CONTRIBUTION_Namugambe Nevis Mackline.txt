@@ -9,3 +9,7 @@ GROUP: E-G02
 CASE: 30-PRODUCE BUYING, Version F
 
 CONTRIBUTIONS
+1. Wrote and developed the C code for the Shamba Tea Buying Management System.
+2. Implemented the program logic, calculations and input validation.
+3. Tested the program to ensure it worked correctly.
+4. Uploaded the program testing screenshots to GitHub.
