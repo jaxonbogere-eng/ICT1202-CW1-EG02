@@ -16,8 +16,9 @@ I defined the objectives: the tea category code must be 1, 2 or 3 for Grade A, G
 I also identified the scope: the system handles a single delivery transaction per run, and invalid codes and non-positive weights must trigger an error and stop processing before calculation.
 
 MY MAIN COMMITS:
-1. Commit ID: XXXXXXX - Added Problem Analysis
+1. Commit ID:b7c7a72 - Added Problem Analysis
 2. Commit ID: c5ba2b2 - Added CONTRIBUTION_Arafah.txt
+3. commit ID: 892d3ec - Added testing row3 SSEMUKO ARAFAH 
 
 MY PERSONAL TEST ROW:
 row3_ SSEMUKO ARAFAH 
