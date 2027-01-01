@@ -1,0 +1,26 @@
+ICT 1202 / 1203 ST – PROGRAMMING FUNDAMENTALS
+COURSEWORK ONE: DECISION PROBLEMS
+GROUP E-G02
+CASE 30 – PRODUCE BUYING
+VERSION F
+
+OFFICIAL TEST DATA
+
+Row | Leaf-quality grade | Total leaf weight (kg) | Wet leaf weight (kg) | Value at grade price (UGX) | Wet leaf above allowance (kg) | Wet-leaf deduction (UGX) | Amount paid (UGX)
+0 | 1 | 100 | 0 | 60,000 | 0 | 0 | 60,000
+1 | 1 | 100 | 10 | 60,000 | 0 | 0 | 60,000
+2 | 1 | 100 | 11 | 60,000 | 1 | 200 | 59,800
+3 | 2 | 200 | 30 | 90,000 | 20 | 4,000 | 86,000
+4 | 3 | 50 | 50 | 15,000 | 40 | 8,000 | 7,000
+5 | 2 | 5,000 | 10 | 2,250,000 | 0 | 0 | 2,250,000
+6 | 3 | 1 | 0 | 300 | 0 | 0 | 300
+7 | 1 | 1,000 | 110 | 600,000 | 100 | 20,000 | 580,000
+8 | 0 | 100 | 5 | REJECT | — | — | —
+9 | 2 | 50 | 60 | REJECT | — | — | —
+
+NOTES:
+- Row 8: Reject because the leaf-quality grade code is invalid (must be 1, 2 or 3).
+- Row 9: Reject because wet-leaf weight is greater than total leaf weight.
+- For rejected rows, no receipt or amount payable should be printed.
+- Wet-leaf allowance: 10 kg.
+- Wet-leaf deduction: UGX 200 for each kilogram above the 10 kg allowance.
