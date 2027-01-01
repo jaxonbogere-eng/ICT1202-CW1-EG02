@@ -13,3 +13,7 @@ CONTRIBUTIONS
 2. Implemented the program logic, calculations and input validation.
 3. Tested the program to ensure it worked correctly.
 4. Uploaded the program testing screenshots to GitHub.
+
+GITHUB LINK:
+https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02
+
