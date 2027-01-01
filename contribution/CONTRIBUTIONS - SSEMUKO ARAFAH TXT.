@@ -1,1 +1,27 @@
+CONTRIBUTION STATEMENT
 
+Name: SSEMUKO ARAFAH
+Student Number: VU-BAE-2607-3213-EVE
+Group: EG02
+Case: Produce Buying - Shamba Tea
+Role: Problem Analyst
+MY CONTRIBUTIONS:
+I discussed the problem analysis together with Kembabazi Joan.
+I produced and uploaded the Problem Analysis.
+
+In the Problem Analysis, I identified the problem of the tea buying center and the need for an automated system to evaluate farmer tea leaf deliveries and compute the accurate payout in Ugandan shillings (UGX).
+
+I defined the objectives: the tea category code must be 1, 2 or 3 for Grade A, Grade B and Grade C respectively, unknown codes must be rejected immediately, and the delivered weight in kg must be strictly greater than zero.
+
+I also identified the scope: the system handles a single delivery transaction per run, and invalid codes and non-positive weights must trigger an error and stop processing before calculation.
+
+MY MAIN COMMITS:
+1. Commit ID: XXXXXXX - Added Problem Analysis
+2. Commit ID: c5ba2b2 - Added CONTRIBUTION_Arafah.txt
+
+MY PERSONAL TEST ROW:
+row3_ SSEMUKO ARAFAH 
+GITHUB REPO,SITORY:
+https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02
+
+DATE: 31 December 2026
