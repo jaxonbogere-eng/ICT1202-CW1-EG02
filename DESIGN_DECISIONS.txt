@@ -1,1 +1,54 @@
+DESIGN DECISIONS
 
+Course: ICT 1202 / 1203 ST – Programming Fundamentals
+Coursework: Coursework One – Decision Problems
+Group: E-G02
+Case: 30 – Produce Buying
+Version: F
+Business: Shamba Tea
+
+1. Tea Grade Selection
+
+Decision: Use grade codes 1, 2 and 3 to determine the price per kilogram.
+
+Alternatives considered: Allowing users to enter the price manually.
+
+Reason: Grade codes reduce input errors and ensure the correct official prices are applied:
+
+Grade 1: UGX 600 per kg
+
+Grade 2: UGX 450 per kg
+
+Grade 3: UGX 300 per kg
+
+2. Input Validation
+
+Decision: Validate all inputs before performing calculations.
+
+Alternatives considered: Accepting entered values and calculating immediately.
+
+Reason: Validation prevents impossible or incorrect data from being processed. The program checks that the grade is between 1 and 3, total weight is between 1 and 5,000 kg, wet weight is between 0 and 5,000 kg, and wet weight does not exceed total weight.
+
+3. Use of Named Constants
+
+Decision: Store grade prices, wet-leaf allowance and deduction rate as named constants.
+
+Alternatives considered: Writing the values directly inside calculation statements.
+
+Reason: Named constants make the program easier to understand, maintain and update while reducing accidental changes to official rates.
+
+4. Wet-Leaf Allowance and Deduction
+
+Decision: Allow up to 10 kg of wet leaf without a deduction. Deduct UGX 200 for every kilogram above the allowance.
+
+Alternatives considered: Deducting money for all wet leaf or using a different allowance.
+
+Reason: The 10 kg allowance and UGX 200 deduction rate follow the official Case 30, Version F requirements.
+
+5. Calculation of Amount Payable
+
+Decision: Calculate the initial value using total leaf weight multiplied by the selected grade price, then subtract the wet-leaf deduction.
+
+Alternatives considered: Calculating payment using wet-leaf weight alone or applying the deduction before determining the grade value.
+
+Reason: This approach follows the official pricing and deduction rules and produces the required amount payable.
