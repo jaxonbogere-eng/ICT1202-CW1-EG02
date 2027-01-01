@@ -23,4 +23,10 @@ I also identified the edge cases: exactly 50 kg , exactly 200 kg and decimal wei
 In the IPO table , Identified the process for checking the kg band and calculating amount = kg x price and the outputs : farmer name , tea grade , quantity in kg , price per kg amount and total to pay.
 
 MY MAIN COMMITS ID
-Commit ID : d6886aa added personal test row 
+Commit ID : d6886aa added personal test row
+Commit ID : 6216f5b added Rules and IPO table
+
+GITHUB REPOSITORY:
+https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02
+
+DATE: 31 December 2026
