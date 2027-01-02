@@ -8,6 +8,9 @@ GROUP: E-G02
 
 CASE: 30 – Produce Buying, Version F
 
+ROLE:
+Group leader, repository manager and C programming
+
 CONTRIBUTIONS
 1. Coordinating and supervising group activities.
 2. Assigning and monitoring responsibilities.
