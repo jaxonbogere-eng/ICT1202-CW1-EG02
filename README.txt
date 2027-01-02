@@ -3,7 +3,7 @@ https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02.git
 No.	Student Name	                        Registration Number	                 Assigned Role
 1	BOGERE JACKSON	VU-BCS-2607-2326-EVE	jaxonbogere-eng Group Leader, Repository Manager, and C Programmer
 2	BUSOOLO JAIRUS	VU-DIT-2607-1503-EVE	busoolsjairus-commits Pseudocode writer
-3	MUKISA MARK EMMANUEL	VU-BIT-2507-3059-DAY	 mukisa125 Testing
+3	MUKISA MARK EMMANUEL	VU-BIT-2507-3059-DAY	 mukisa125 Testing & Verification
 4	KUSASIRA SHAROT LORA	VU-BAE-2607-2322-EVE	sharot2 documentation
 5	KEMBABAZI JOAN	VU-BAE-2607-0144-EVE	maxycarlz IPO_table and problem analyst
 6	KISITU FREDRICK	VU-BIT-2607-4142-EVE	kisitufredrick409-maker Flowchart Designer
