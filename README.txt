@@ -1,4 +1,7 @@
 https://github.com/jaxonbogere-eng/ICT1202-CW1-EG02.git
+E-G02
+CASE 30 
+VERSION F
 
 No.	Student Name	                        Registration Number	                 Assigned Role
 1	BOGERE JACKSON	VU-BCS-2607-2326-EVE	jaxonbogere-eng Group Leader, Repository Manager, and C Programmer.
